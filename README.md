@@ -1,4 +1,4 @@
-## Hi there 👋
+## 🚀 My personal GitHub profile showcasing my journey as a Computer Science Engineering student, technical skills, projects, and passion for software development. Exploring technologies, building projects, and growing as a developer.
 
 <!--
 **venkat-20-05/venkat-20-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
