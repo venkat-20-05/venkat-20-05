@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020024,50:003B73,100:00CFFF&text=VENKAT%20REDDY&fontSize=55&fontColor=FFFFFF&animation=fadeIn&stroke=00BFFF&strokeWidth=2" width="100%"/>
 
-<img src="./assets/profile.png" width="150" alt="Venkat Reddy - Developer Profile"/>
+<img src="Scan documents20261214_185214.pdf" width="150" alt="Venkat Reddy - Developer Profile"/>
 
 # REDDY NAGA VENKATA SAI
 
