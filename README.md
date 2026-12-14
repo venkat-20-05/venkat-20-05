@@ -1,163 +1,77 @@
+
 <div align="center">
 
-<!-- CYBERPUNK BLUE PROFILE HEADER -->
+# 👋 Hi, I'm Venkat Reddy
 
-<img src="./assets/profile.png" width="155" height="155" style="border-radius: 50%; border: 4px solid #00D9FF;" alt="Venkat Reddy Profile Photo"/>
+### 🚀 Aspiring Software Developer | CSE Student | Tech Enthusiast
 
-# ⚡ REDDY NAGA VENKATA SAI
+*Building ideas into reality through code.*
 
-### `VENKAT REDDY` | DEVELOPER IN PROGRESS
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+Computer+Science+Student;Aspiring+Software+Engineer;Python+%7C+Java+%7C+C%2B%2B;Exploring+Web+Development;Building+My+Future+With+Code" alt="Typing Animation"/>
-
-<br/>
-
-<a href="https://github.com/venkat-20-05">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-<a href="https://linkedin.com/in/reddy-naga-venkata-sai-0a12a1354">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=venkat-20-05&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Learning+%26+Building+Every+Day" />
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 About Me
 
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "Venkat Reddy"
-        self.education = "B.Tech - Computer Science"
-        self.college = "Amrita Sai Institute of Science and Technology"
-        self.university = "JNTU Kakinada"
-        self.graduation = 2028
-
-        self.languages = [
-            "C", "C++", "Python", "Java"
-        ]
-
-        self.web_technologies = [
-            "HTML", "CSS", "JavaScript"
-        ]
-
-        self.interests = [
-            "Software Development",
-            "Web Development",
-            "Problem Solving",
-            "Technology"
-        ]
-
-    def current_goal(self):
-        return "Become a skilled Software Engineer"
-
-me = Developer()
-```
-
-- 🎓 Pursuing B.Tech in Computer Science and Engineering.
-- 💻 Interested in software development and emerging technologies.
-- 🌱 Continuously learning programming and development.
-- 🚀 Working towards becoming an industry-ready developer.
-- 🎯 Goal: Build impactful real-world applications.
+- 🎓 B.Tech Computer Science Engineering Student
+- 🏫 Amrita Sai Institute of Science and Technology
+- 📅 Expected Graduation: 2028
+- 💻 Interested in Software Development and Full Stack Development
+- 🌱 Currently improving my programming and development skills
+- 🎯 Goal: Become a skilled Software Engineer
+- ⚡ Believe in learning by building real-world projects.
 
 ---
 
-## 🎓 EDUCATION
-
-| Qualification | Institution | Score |
-|---|---|---|
-| B.Tech CSE | Amrita Sai Institute of Science and Technology | 8.88 CGPA |
-| Intermediate | Sasi Junior College | 92% |
-| SSC | Sasi School | 89% |
-
-**University:** JNTU Kakinada  
-**Expected Graduation:** 2028
-
----
-
-## ⚡ TECH STACK
+## 🛠️ Technical Skills
 
 ### Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" />
-</p>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Web Technologies
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-</p>
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 Featured Projects
 
-<div align="center">
-
-### PROJECTS LOADING...
-
-*Turning ideas into real-world applications.*
-
-</div>
-
-<!-- Replace these placeholders with actual project repositories -->
-
-| Project | Description | Technology |
-|---|---|---|
-| Project 01 | Coming Soon | Python |
-| Project 02 | Coming Soon | JavaScript |
-| Project 03 | Coming Soon | Java |
+> Projects coming soon! Stay tuned.
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=venkat-20-05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api?username=venkat-20-05&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkat-20-05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkat-20-05&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=venkat-20-05&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
+<img src="https://streak-stats.demolab.com?user=venkat-20-05&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION GRAPH
+## 🌐 Connect With Me
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=venkat-20-05&bg_color=0D1117&color=00D9FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/reddy-naga-venkata-sai-0a12a1354)
 
-</div>
-
----
-
-## 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/venkat-20-05">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-
-<a href="https://linkedin.com/in/reddy-naga-venkata-sai-0a12a1354">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/venkat-20-05)
 
 </div>
 
@@ -165,10 +79,8 @@ me = Developer()
 
 <div align="center">
 
-### ⚡ CODE. CREATE. INNOVATE. REPEAT.
+### 💙 "Code. Learn. Build. Repeat."
 
-**"The future belongs to those who build it."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00D9FF&height=120&section=footer" width="100%"/>
+⭐ Thanks for visiting my profile!
 
 </div>
